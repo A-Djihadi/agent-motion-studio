@@ -1,0 +1,30 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><style>
+html,body{overflow:hidden;margin:0}main{position:relative;overflow:hidden;background:#132f37;color:#fff4dc;font-family:Arial,sans-serif}svg{display:block}#offline{position:absolute;background:#fff4dc;color:#132f37;text-align:center;padding:24px 48px;border-radius:90px;font-size:52px;left:50%;bottom:10%;translate:-50% 0}#lamp{display:inline-block;width:31px;height:31px;border-radius:50%;background:#df4318;margin-right:22px}#title{position:absolute;inset:0;display:grid;place-items:center;font-size:92px;letter-spacing:-4px;text-align:center;line-height:1.04}#title span{display:block}#brand{position:absolute;top:12%;width:100%;text-align:center;font-size:72px;font-weight:bold;letter-spacing:-4px}
+</style><script src="gsap.min.js"></script></head><body>
+<main data-composition-id="kairn" data-width="WIDTH" data-height="HEIGHT" data-start="0" data-duration="15" data-fps="30" style="width:WIDTHpx;height:HEIGHTpx">
+<svg width="WIDTH" height="HEIGHT" viewBox="0 0 WIDTH HEIGHT"><defs><g id="hill" fill="none" stroke="#9cae98"></g><clipPath id="fold"><path d="M-410 -212L-139 -276L139 -220L410 -276V210L139 276L-139 220L-410 276Z"/></clipPath></defs>
+<g transform="translate(960 540)" id="center" data-layout-allow-overflow="true"><g id="map" clip-path="url(#fold)"><path fill="#fff4dc" d="M-420 -290h840v580h-840z"/>
+<use href="#hill" transform="translate(-275 -90) rotate(40)"/><use href="#hill" transform="translate(279 179) rotate(-32)"/>
+<path fill="#123437" opacity=".1" d="M-139 -290h278v580h-278z"/>
+<path d="M-473 -185 Q-123 -282 -99 -127T132 22T450 39" stroke="#75b7c8" stroke-width="18" fill="none"/>
+<path id="track" fill="none" stroke="#cc4118" stroke-linecap="round" stroke-width="14" d="M-320 157 C-166 146 -300 -51 -146 -7 S32 198 88 64 S-50 -182 108 -145 S277 -20 308 -142"/>
+<circle cx="-320" cy="157" r="19" fill="#132f37"/><circle id="finish" cx="308" cy="-142" r="24" fill="#d94416" stroke="#fff4dc" stroke-width="7"/></g></g></svg>
+<div id="brand">Kairn</div><div id="offline"><span id="lamp"></span>Hors-ligne</div>
+<div id="title"><div>Le sentier,<span>même sans barre.</span></div></div></main>
+<script>
+const v=WIDTH<HEIGHT;
+document.querySelector('#center').setAttribute('transform',v?'translate(540 960) scale(1.02)':'translate(960 540) scale(1.02)');
+for(let i=1;i<=26;i++){let p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d','M-10 0C-14 -14 14 -10 10 -1 S3 6 -1 8S-8 9 -10 0Z');p.setAttribute('transform',`scale(${i*1.35})`);p.setAttribute('stroke-width',(i%5?1:2)/(i*1.35));document.querySelector('#hill').append(p)}
+const line=document.querySelector('#track'),L=line.getTotalLength();line.style.strokeDasharray=L;
+const tl=gsap.timeline({paused:true});
+tl.from('#map',{scaleX:.12,scaleY:.76,opacity:.2,transformOrigin:'50% 50%',duration:2.1,ease:'expo.out'},0)
+.fromTo('#track',{strokeDashoffset:L},{strokeDashoffset:0,duration:5.7,ease:'sine.inOut'},1.55)
+.from('#finish',{scale:0,transformOrigin:'50% 50%',duration:.66,ease:'back.out(1.4)'},7.18)
+.from('#offline',{y:50,opacity:0,duration:.72},7.6)
+.fromTo('#lamp',{boxShadow:'0 0 0px #ff602700'},{boxShadow:'0 0 26px #ff6027',duration:.65,yoyo:true,repeat:3},8.28)
+.to('#offline',{opacity:0,duration:.5},10.8)
+.to('#map',{scale:5.2,opacity:.12,transformOrigin:'50% 50%',duration:2.3,ease:'expo.inOut'},10.55)
+.from('#title',{scale:.88,opacity:0,duration:1.05,ease:'power2.out'},11.9)
+.to('#title',{scale:1.045,duration:2.05},12.95);
+window.__timelines=window.__timelines||{};window.__timelines.kairn=tl;
+</script></body></html>
