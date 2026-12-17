@@ -29,6 +29,7 @@ Pourquoi la liste fait 16 entrées et pas 20, et ce qu'on a retiré de la liste 
 
 - **Cinetic** (Leonxlnx/cinetic) — ajouté à la demande de Djihadi : c'est le modèle « films + source » du dépôt, et le skill motion design le plus abouti pour agents en 2026.
 - **Brag** — ajouté : la commande « transforme ton projet en vidéo de lancement » est exactement l'usage que ce dépôt vise.
+- **Revideo, Motion Canvas, Manim, Lottie-web, Anime.js, Herk Edit Kit** — ajoutés car actifs et complémentaires : un fork Remotion orienté montage (Revideo), des explainers vectoriels (Motion Canvas), l'animation mathématique (Manim), la lecture Lottie dans le web (Lottie-web), un moteur d'animation léger (Anime.js) et un kit de montage de rushs par-dessus HyperFrames (Herk Edit Kit).
 
 ## Règle de relevé
 
