@@ -1,0 +1,24 @@
+# Creative Commons Attribution 4.0 International
+
+Ce dépôt (le texte, les prompts et la sélection) est mis à disposition sous la licence
+**Creative Commons Attribution 4.0 International (CC-BY-4.0)**.
+
+Attribution : **Djihadi Ahamdy** — https://github.com/A-Djihadi
+
+Le texte intégral de la licence est disponible à l'adresse :
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+## Note sur les outils listés
+
+Cette licence ne couvre que **le contenu de ce dépôt** (la liste, les descriptions,
+les prompts et le plan des films). Chaque outil listé dans `README.md` **garde sa
+propre licence**, indiquée à son entrée et lue dans son dépôt d'origine. Avant de
+redistribuer ou d'utiliser un outil en production, reporte-toi à sa licence, pas à
+celle-ci. Deux cas à vérifier en particulier : **Remotion** (licence société au-delà
+de 3 employés) et **GSAP** (licence « standard, no charge » de GreenSock).
+
+## Attribution suggérée
+
+```
+Studio motion pour agents IA — Djihadi Ahamdy (CC-BY-4.0)
+```
